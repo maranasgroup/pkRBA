@@ -2,6 +2,7 @@
 #  'MET-' prefixed metabolites and protein metabolites replaced by 'BIO-prot' (with a coefficient based on the molecular weight of the amino acids) to allow flexibility in proteins used.
 # Note: Review this file carefully (and the rxn Biomass_MFA, for comparison) before using it in your model. If other aspects of biomass composition should vary (e.g., carbohydrate fraction varying based on growth rate), see the documentation for more information.
 
+# Potential cofactors/PTMs to consider removing from biomass, since their inclusion in proteins may overestimate their demand in the model:['ca2_c', 'cu2_c', 'fe2_c', 'h2o_c', 'h_c', 'k_c', 'mg2_c', 'mn2_c', 'zn2_c']
 # For reference, here are automatically predicted values for:
 #   GAM (growth-associated maintenance): 214.719854 mmol ATP/gDW
 #   biomass MW: 1.001823897311992 g/mmol (should be close to 1 g/mmol; if not, confirm that GAM was accounted for properly and that all biomass components have formula weights available).
